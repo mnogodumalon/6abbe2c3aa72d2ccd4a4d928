@@ -1,0 +1,668 @@
+{
+  "appgroup_id": "6abbe2c3aa72d2ccd4a4d928",
+  "appgroup_name": "Yoga Kurs Management",
+  "apps": {
+    "kursleiterverwaltung": {
+      "app_id": "6abbe2a509e3f7f14ef5b89e",
+      "name": "Kursleiterverwaltung",
+      "main": false,
+      "controls": {
+        "vorname": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/vorname",
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "nachname": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/nachname",
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "email": {
+          "kind": "emailcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/email",
+          "identifier": "email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "telefon": {
+          "kind": "telcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/telefon",
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number (or `null`/`None`). Might include country prefix and should include area code.",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "yoga_stile": {
+          "kind": "multiplecheckboxlookupcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/yoga_stile",
+          "identifier": "yoga_stile",
+          "label": "Yoga-Stile",
+          "type": "multiplelookup",
+          "subtype": "checkbox",
+          "fulltype": "multiplelookup/checkbox",
+          "description": "Arbitrary number of selected options out of multiple available ones.\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be a list of keys from this `lookup_data` attribute.\n\nDisplayed as multiple checkbox fields in HTML pages.",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_data": {
+            "hatha": "Hatha Yoga",
+            "vinyasa": "Vinyasa Yoga",
+            "yin": "Yin Yoga",
+            "ashtanga": "Ashtanga Yoga",
+            "kundalini": "Kundalini Yoga",
+            "restorative": "Restorative Yoga",
+            "power": "Power Yoga",
+            "bikram": "Bikram Yoga"
+          },
+          "lookup_items": {
+            "hatha": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Hatha Yoga",
+              "translations": null
+            },
+            "vinyasa": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Vinyasa Yoga",
+              "translations": null
+            },
+            "yin": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Yin Yoga",
+              "translations": null
+            },
+            "ashtanga": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Ashtanga Yoga",
+              "translations": null
+            },
+            "kundalini": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Kundalini Yoga",
+              "translations": null
+            },
+            "restorative": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Restorative Yoga",
+              "translations": null
+            },
+            "power": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Power Yoga",
+              "translations": null
+            },
+            "bikram": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Bikram Yoga",
+              "translations": null
+            }
+          }
+        },
+        "zertifizierungen": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/zertifizierungen",
+          "identifier": "zertifizierungen",
+          "label": "Zertifizierungen",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "biografie": {
+          "kind": "textareacontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/biografie",
+          "identifier": "biografie",
+          "label": "Biografie",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "profilfoto": {
+          "kind": "filecontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/controls/profilfoto",
+          "identifier": "profilfoto",
+          "label": "Profilfoto",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file (or `null`/`None`).\n\nThe field value will be the URL to download the file in the form `https://my.living-apps.de/files/6abbe2a509e3f7f14ef5b89e/data/<record-id>/<control-identifier>/<internal-id>` (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null
+        }
+      }
+    },
+    "kursverwaltung": {
+      "app_id": "6abbe2acf642fd1802b9bf7d",
+      "name": "Kursverwaltung",
+      "main": false,
+      "controls": {
+        "kursname": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/kursname",
+          "identifier": "kursname",
+          "label": "Kursname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "beschreibung": {
+          "kind": "textareacontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/beschreibung",
+          "identifier": "beschreibung",
+          "label": "Kursbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "yoga_stil": {
+          "kind": "lookupselectcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/yoga_stil",
+          "identifier": "yoga_stil",
+          "label": "Yoga-Stil",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_data": {
+            "hatha": "Hatha Yoga",
+            "vinyasa": "Vinyasa Yoga",
+            "yin": "Yin Yoga",
+            "ashtanga": "Ashtanga Yoga",
+            "kundalini": "Kundalini Yoga",
+            "restorative": "Restorative Yoga",
+            "power": "Power Yoga",
+            "bikram": "Bikram Yoga"
+          },
+          "lookup_items": {
+            "hatha": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Hatha Yoga",
+              "translations": null
+            },
+            "vinyasa": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Vinyasa Yoga",
+              "translations": null
+            },
+            "yin": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Yin Yoga",
+              "translations": null
+            },
+            "ashtanga": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Ashtanga Yoga",
+              "translations": null
+            },
+            "kundalini": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Kundalini Yoga",
+              "translations": null
+            },
+            "restorative": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Restorative Yoga",
+              "translations": null
+            },
+            "power": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Power Yoga",
+              "translations": null
+            },
+            "bikram": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Bikram Yoga",
+              "translations": null
+            }
+          }
+        },
+        "schwierigkeitsgrad": {
+          "kind": "lookupradiocontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/schwierigkeitsgrad",
+          "identifier": "schwierigkeitsgrad",
+          "label": "Schwierigkeitsgrad",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as radio button fields in HTML pages.",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_data": {
+            "anfaenger": "Anfänger",
+            "fortgeschrittene": "Fortgeschrittene",
+            "alle_levels": "Alle Levels"
+          },
+          "lookup_items": {
+            "anfaenger": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Anfänger",
+              "translations": null
+            },
+            "fortgeschrittene": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Fortgeschrittene",
+              "translations": null
+            },
+            "alle_levels": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Alle Levels",
+              "translations": null
+            }
+          }
+        },
+        "kursdatum": {
+          "kind": "datetimeminutecontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/kursdatum",
+          "identifier": "kursdatum",
+          "label": "Kursdatum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute (or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` (or `null`/`None`).\n\nFor example: `2000-02-29T11:30`.\n\nFor `POST`/`PUT`/`PATCH` requests the REST API uses a liberal parsing approach so that strings like `2026`, `February 29, 2000 12:34 MEST`, `letztes Jahr` etc. will be accepted as value datetime values. However this runs the risk of parsing ambiguous values incorrectly. To ensure reliable parsing it is best to use the canonical format specified above.",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "dauer_minuten": {
+          "kind": "numbercontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/dauer_minuten",
+          "identifier": "dauer_minuten",
+          "label": "Dauer (in Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`/`None`).",
+          "required": true,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null,
+          "precision": null
+        },
+        "kursort": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/kursort",
+          "identifier": "kursort",
+          "label": "Kursort / Raum",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "max_teilnehmer": {
+          "kind": "numbercontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/max_teilnehmer",
+          "identifier": "max_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`/`None`).",
+          "required": true,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null,
+          "precision": null
+        },
+        "preis": {
+          "kind": "numbercontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/preis",
+          "identifier": "preis",
+          "label": "Preis (in Euro)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null,
+          "precision": null
+        },
+        "kursleiter": {
+          "kind": "applookupselectcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/controls/kursleiter",
+          "identifier": "kursleiter",
+          "label": "Kursleiter",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Kursleiterverwaltung' with the id `6abbe2a509e3f7f14ef5b89e` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e/records/<record-id>` (or `null`/`None`).\n\nWhen writing, either pass a record URL through exactly as this API returned it, or send the portable relative form `/apps/6abbe2a509e3f7f14ef5b89e/records/<record-id>`. Other equivalent record-URL forms are accepted as well.\n\nDisplayed as single-select field in HTML pages.",
+          "required": true,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_app": "https://my.living-apps.de/rest/v1/apps/6abbe2a509e3f7f14ef5b89e",
+          "on_delete": null
+        }
+      }
+    },
+    "kursanmeldung": {
+      "app_id": "6abbe2adfa461a6547faea2e",
+      "name": "Kursanmeldung",
+      "main": false,
+      "controls": {
+        "teilnehmer_vorname": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/teilnehmer_vorname",
+          "identifier": "teilnehmer_vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "teilnehmer_nachname": {
+          "kind": "textcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/teilnehmer_nachname",
+          "identifier": "teilnehmer_nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "teilnehmer_email": {
+          "kind": "emailcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/teilnehmer_email",
+          "identifier": "teilnehmer_email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "teilnehmer_telefon": {
+          "kind": "telcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/teilnehmer_telefon",
+          "identifier": "teilnehmer_telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number (or `null`/`None`). Might include country prefix and should include area code.",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null
+        },
+        "erfahrungslevel": {
+          "kind": "lookupradiocontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/erfahrungslevel",
+          "identifier": "erfahrungslevel",
+          "label": "Erfahrungslevel",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as radio button fields in HTML pages.",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_data": {
+            "keine_erfahrung": "Keine Erfahrung",
+            "anfaenger": "Anfänger",
+            "fortgeschritten": "Fortgeschritten",
+            "erfahren": "Erfahren"
+          },
+          "lookup_items": {
+            "keine_erfahrung": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Keine Erfahrung",
+              "translations": null
+            },
+            "anfaenger": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Anfänger",
+              "translations": null
+            },
+            "fortgeschritten": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Fortgeschritten",
+              "translations": null
+            },
+            "erfahren": {
+              "kind": "lookupitem",
+              "url": null,
+              "label": "Erfahren",
+              "translations": null
+            }
+          }
+        },
+        "kurs": {
+          "kind": "applookupselectcontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/kurs",
+          "identifier": "kurs",
+          "label": "Kurs",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Kursverwaltung' with the id `6abbe2acf642fd1802b9bf7d` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d/records/<record-id>` (or `null`/`None`).\n\nWhen writing, either pass a record URL through exactly as this API returned it, or send the portable relative form `/apps/6abbe2acf642fd1802b9bf7d/records/<record-id>`. Other equivalent record-URL forms are accepted as well.\n\nDisplayed as single-select field in HTML pages.",
+          "required": true,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null,
+          "lookup_app": "https://my.living-apps.de/rest/v1/apps/6abbe2acf642fd1802b9bf7d",
+          "on_delete": null
+        },
+        "anmerkungen": {
+          "kind": "textareacontrol",
+          "url": "https://my.living-apps.de/rest/v1/apps/6abbe2adfa461a6547faea2e/controls/anmerkungen",
+          "identifier": "anmerkungen",
+          "label": "Anmerkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": false,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": null,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "translations": null
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kursleiterverwaltung",
+      "Kursverwaltung",
+      "Kursanmeldung"
+    ]
+  }
+}

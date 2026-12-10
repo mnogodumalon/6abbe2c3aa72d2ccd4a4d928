@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "kursanmeldung",
+      "type": "custom",
+      "entity": "kursanmeldung",
+      "title": "Kursanmeldung",
+      "published": false,
+      "fields": [
+        "teilnehmer_vorname",
+        "teilnehmer_nachname",
+        "teilnehmer_email",
+        "teilnehmer_telefon",
+        "erfahrungslevel",
+        "kurs",
+        "anmerkungen"
+      ],
+      "policy": null
+    }
+  ]
+}

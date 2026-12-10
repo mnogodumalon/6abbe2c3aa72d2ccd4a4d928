@@ -1,0 +1,27 @@
+{
+  "KursleiterverwaltungDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna@yoga.de",
+    "zertifizierungen": "z. B. RYT 200, Yin-Ausbildung",
+    "biografie": "Werdegang und Yoga-Erfahrung"
+  },
+  "KursverwaltungDialog.tsx": {
+    "kursname": "z. B. Morgenflow",
+    "beschreibung": "Was erwartet die Teilnehmer?",
+    "yoga_stil": "z. B. Hatha, Vinyasa",
+    "kursdatum": "Wann findet der Kurs statt?",
+    "dauer_minuten": "z. B. 60",
+    "kursort": "z. B. Studio 1",
+    "max_teilnehmer": "z. B. 15",
+    "preis": "z. B. 15",
+    "kursleiter": "Wer leitet den Kurs?"
+  },
+  "KursanmeldungDialog.tsx": {
+    "teilnehmer_vorname": "z. B. Anna",
+    "teilnehmer_nachname": "z. B. Schmidt",
+    "teilnehmer_email": "z. B. anna@beispiel.de",
+    "kurs": "Welcher Kurs?",
+    "anmerkungen": "Besonderheiten oder Wünsche"
+  }
+}

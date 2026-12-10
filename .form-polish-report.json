@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "Kursleiterverwaltung": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten der Kursleiter ohne numerische Felder, daher keine Formeln oder Standardwerte."
+    },
+    "Kursverwaltung": {
+      "placeholders_set": 9,
+      "defaults_keys": [
+        "kursdatum",
+        "schwierigkeitsgrad",
+        "dauer_minuten"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da kein Datumspaar und keine über applookup erreichbaren Zahlenfelder vorhanden sind."
+    },
+    "Kursanmeldung": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formel, da die Anmeldung kein Mengen- oder Gesamtpreisfeld und kein Datumspaar enthält, der Kurspreis also nur über den Kurs selbst gilt."
+    }
+  }
+}

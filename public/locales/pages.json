@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "+ Anmeldung": "+ Registration",
+      "Ab 80 % belegt": "80% or more booked",
+      "Aktuell sind keine kommenden Kurse geplant.": "No upcoming classes are currently scheduled.",
+      "Alle Kurse haben Anmeldungen": "All classes have registrations",
+      "Als Nächstes: {0} mit {1} ({2}) — {3} fast ausgebucht.": "Next up: {0} with {1} ({2}) — {3} almost fully booked.",
+      "Als Nächstes: {0} mit {1} ({2}) — {3} stehen an.": "Next up: {0} with {1} ({2}) — {3} coming up.",
+      "Anmeldung erfassen": "Add Registration",
+      "Ersten Kurs anlegen": "Create First Class",
+      "Fast ausgebucht": "Almost Fully Booked",
+      "Keine kommenden Kurse geplant.": "No upcoming classes scheduled.",
+      "Kommende Kurse": "Upcoming Classes",
+      "Neuer Kurs": "New Class",
+      "Neueste Anmeldungen": "Latest Registrations",
+      "Noch bewerben": "Still to Promote",
+      "Noch kein Kurs im Plan — lege deinen ersten Yoga-Kurs an und nimm Anmeldungen entgegen.": "No classes scheduled yet — create your first yoga class and start accepting registrations.",
+      "Noch keine Anmeldungen eingegangen.": "No registrations received yet.",
+      "Noch überall Platz": "Spots Still Available",
+      "Nächste Kurse": "Next Classes",
+      "Ohne Anmeldung": "No Registrations",
+      "{0} verschoben": "{0} postponed",
+      "{0} von {1} Plätzen belegt": "{0} of {1} spots booked"
+    }
+  },
+  "v": 1
+}
